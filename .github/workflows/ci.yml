@@ -14,7 +14,7 @@ permissions:
 
 env:
   # The SolidCraft release whose solidcraft-cli checks and tests the plugin.
-  SOLIDCRAFT_VERSION: "0.50.0"
+  SOLIDCRAFT_VERSION: "0.51.2"
 
 jobs:
   build:
@@ -44,9 +44,9 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          name="solidcraft-$SOLIDCRAFT_VERSION-linux-x86_64"
+          name="solidcraft-cli-$SOLIDCRAFT_VERSION-linux-x86_64"
           gh release download "v$SOLIDCRAFT_VERSION" --repo tangency-labs/solidcraft --pattern "$name.tar.gz"
-          tar -xzf "$name.tar.gz" --strip-components=2 "$name/bin/solidcraft-cli"
+          tar -xzf "$name.tar.gz" --strip-components=1 "$name/solidcraft-cli"
           rm "$name.tar.gz"
 
       - name: Check

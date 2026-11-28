@@ -77,7 +77,7 @@ in the Model tab at once.
 | `plugin.json` | The manifest: id, name, version, the commands the plugin may run, and its entries with their forms. |
 | `src/lib.rs` | The code. SolidCraft calls `execute` with an entry's name and its form's values; each entry is one arm of the `match`. |
 | `tests/*.json` | One file per test case: an entry, its parameters, and the reply, error or model it should give. |
-| `wit/plugin.wit` | The interface between SolidCraft and plugins, copied from SolidCraft 0.50.0. Don't edit it. |
+| `wit/plugin.wit` | The interface between SolidCraft and plugins, copied from SolidCraft 0.51.2. Don't edit it. |
 | `scripts/` | The build scripts. |
 | `.github/workflows/ci.yml` | Build, check and test on every push; publish a release for a version tag. |
 
@@ -111,7 +111,7 @@ lists for it.
 
 ## Newer SolidCraft versions
 
-`wit/plugin.wit` and the `solidcraft-cli` the workflow uses come from SolidCraft 0.50.0. To use
+`wit/plugin.wit` and the `solidcraft-cli` the workflow uses come from SolidCraft 0.51.2. To use
 what a later release adds to plugins:
 1. Copy `crates/craft-plugin/wit/plugin.wit` from that release's source into `wit/`.
 2. Raise `min_host_version` in `plugin.json`, so older SolidCraft versions refuse the plugin
