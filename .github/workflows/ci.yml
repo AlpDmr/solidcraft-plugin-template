@@ -52,7 +52,8 @@ jobs:
       - name: Check
         run: ./solidcraft-cli plugin check "dist/$PLUGIN_ID"
 
-      # Runs every case in tests/; an entry without a case fails the run.
+      # Runs every case in tests/. An entry without a case runs with its defaults; one whose
+      # defaults are not enough fails the run.
       - name: Test
         run: ./solidcraft-cli plugin test "dist/$PLUGIN_ID" --require-cases
 

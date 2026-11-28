@@ -59,8 +59,10 @@ solidcraft-cli plugin test dist/<id> --require-cases
 ```
 
 `plugin check` reports problems in the package, each with how to fix it. `plugin test` runs every
-case in `tests/` against a real SolidCraft design. `--require-cases` fails when an entry has no
-case, so a new entry cannot go untested. The workflow runs both on every push.
+case in `tests/` against a real SolidCraft design. An entry with no case runs once with its form's
+defaults, when they are enough; `--require-cases` fails an entry that has neither, so a new entry
+cannot go untested. A run with the defaults only shows the entry does not fail, so add cases for
+what it should do. The workflow runs both on every push.
 
 ## Install it
 
