@@ -87,6 +87,9 @@ To add an entry:
 3. Add its arm in `src/lib.rs`.
 4. Give it a test case in `tests/`.
 
+Every entry gets a button in the Model tab's **Plugins** group. To give it a button in another
+tab too, such as Surface, add `"slots": [{"kind": "ribbon", "name": "Surface"}]` to the entry.
+
 The guide covers panels, importers, settings and the other kinds of entries. If your plugin needs
 files such as icons, put them in `assets/`: the build ships that folder in the zip.
 

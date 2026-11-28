@@ -16,8 +16,7 @@
         "length": {"type": "number", "title": "Length", "default": 40, "minimum": 0.1, "unit": "mm"},
         "width": {"type": "number", "title": "Width", "default": 20, "minimum": 0.1, "unit": "mm"},
         "height": {"type": "number", "title": "Height", "default": 10, "minimum": 0.1, "unit": "mm"}
-      }},
-      "slots": [{"kind": "ribbon", "name": "Model"}]
+      }}
     }],
     "limits": {"fuel": 1000000000, "memory_mib": 32, "deadline_ms": 5000}
   }
